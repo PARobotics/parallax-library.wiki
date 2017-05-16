@@ -10,9 +10,9 @@
 [Configuring Bailout Button](https://github.com/PARobotics/Robotics-Library/wiki/Configuring-Bailout-Button)
 
 # Motor Control
+[Slew Rate Control](https://github.com/PARobotics/Robotics-Library/wiki/Slew-Rate-Control)  
 
 # Sensors
-
 
 # Debugging
 
