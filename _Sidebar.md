@@ -8,7 +8,8 @@
 
 # User Control
 [Advanced Remote Functionality](https://github.com/PARobotics/Robotics-Library/wiki/Registering-Different-Types-of-Button-Clicks)  
-[Configuring Bailout Button](https://github.com/PARobotics/Robotics-Library/wiki/Configuring-Bailout-Button)
+[Configuring Bailout Button](https://github.com/PARobotics/Robotics-Library/wiki/Configuring-Bailout-Button)  
+[Custom User Control Procedure](https://github.com/PARobotics/Robotics-Library/wiki/Customizing-User-Control-Procedure)
 
 # Motor Control
 [Slew Rate Control](https://github.com/PARobotics/Robotics-Library/wiki/Slew-Rate-Control)  
