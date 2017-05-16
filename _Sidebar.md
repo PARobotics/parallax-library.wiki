@@ -3,7 +3,8 @@
 
 # Auton/Pre-Auton
 [Controlling the LCD](https://github.com/PARobotics/Robotics-Library/wiki/Controlling-the-LCD)  
-[Using Autonomous Modes](https://github.com/PARobotics/Robotics-Library/wiki/Autonomous)
+[Using Autonomous Modes](https://github.com/PARobotics/Robotics-Library/wiki/Autonomous)  
+[Custom Pre Auton Procedure](https://github.com/PARobotics/Robotics-Library/wiki/Customizing-Pre-Autonomous-Procedure)
 
 # User Control
 [Advanced Remote Functionality](https://github.com/PARobotics/Robotics-Library/wiki/Registering-Different-Types-of-Button-Clicks)  
