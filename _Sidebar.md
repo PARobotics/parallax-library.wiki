@@ -15,6 +15,7 @@
 [Slew Rate Control](https://github.com/PARobotics/Robotics-Library/wiki/Slew-Rate-Control)  
 
 # Sensors
+[Accessing Battery Voltage](https://github.com/PARobotics/Robotics-Library/wiki/Accessing-Battery-Values)
 
 # Debugging
 
