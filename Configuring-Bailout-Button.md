@@ -12,7 +12,7 @@ In addition, you need to define a method `void bailOut()` which should contain c
 ## Example
 ```
 #define USE_BAILOUT 1
-#define BAILOUT_BTN Btn7D //This is the button that when pressed, causes the bailout procedure
+#define BAILOUT_BUTTON Btn7D //This is the button that when pressed, causes the bailout procedure
 void bailOut(){
   //Execute something here
 }
