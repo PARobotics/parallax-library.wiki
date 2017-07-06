@@ -4,7 +4,7 @@ The LCD enables a robot to display sensor data, battery levels, funny messages, 
 The LCD functionality provided by this library enables the user to display a message during user control and cycle between autonomous modes during pre autonomous.
 
 ## Usage 
-In config.c: 
+Your LCD must first be plugged into UART2 on the cortex in order for the following code to work. In config.c: 
 `#define USE_LCD 1`  
 You also need to provide a method `void lcdGenerateMessage()` that sets the variables `lcdStr1` and `lcdStr2` to the values that you want to be displayed. For example:  
 ```
