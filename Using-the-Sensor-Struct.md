@@ -4,7 +4,7 @@ This library provides the `sensor` structure for VEX sensors which makes monitor
 
 ## Setup
 
-Define and initialize a `Sensor` within your code like the example below:
+Define and initialize a `sensor` within your code like the example below:
 
 ```
 sensor sensor_name;
