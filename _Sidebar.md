@@ -16,6 +16,7 @@
 
 # Sensors
 [Accessing Battery Voltage](https://github.com/PARobotics/Robotics-Library/wiki/Accessing-Battery-Values)
+[Sensor Struct](https://github.com/PARobotics/Robotics-Library/wiki/Using-the-Sensor-Struct)
 
 # Debugging
 
