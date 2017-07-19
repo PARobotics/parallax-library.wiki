@@ -1,21 +1,19 @@
 # Sensor Struct
 
-This library provides the `Sensor` structure for VEX sensors which makes monitoring their speed and values much more simple. 
+This library provides the `sensor` structure for VEX sensors which makes monitoring their speed and values much more simple. 
 
 ## Setup
 
-First, you must write a "getter" method for this sensor's value. It needs to return an int value, and cannot take parameters. For example:
+Define and initialize a `Sensor` within your code like the example below:
 
 ```
-int getLiftValue(){
-   return nMotorEncoder[LIFT_MOTOR];
-}
+sensor sensor_name;
 ```
 
-Then, define and initialize a `Sensor` within your code like the example below:
+Then, add the port that this sensor is bound to (i.e. in1, dgtl1, I2C_1). For example:
 
 ```
-struct Sensor sensor_name = {0, 0, 0, 0, getLiftValue} //replace getLiftValue with your getter method's name 
+sensor_name.port = I2C_1;
 ```
  
 ## Usage
