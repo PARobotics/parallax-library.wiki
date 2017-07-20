@@ -19,4 +19,5 @@
 [Sensor Struct](https://github.com/PARobotics/Robotics-Library/wiki/Using-the-Sensor-Struct)
 
 # Debugging
+[Enabling Debugging](https://github.com/PARobotics/parallax-library/wiki/Debugging)
 
