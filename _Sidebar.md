@@ -1,5 +1,3 @@
-**Color Code:** Features of this library are color coded by who should be using them. 
-
 Beginner Features: ![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+)  
 Intermediate Features: ![#f1c40f](https://placehold.it/15/f1c40f/000000?text=+)  
 Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)  
