@@ -8,6 +8,7 @@
 [Custom Pre Auton Procedure](https://github.com/PARobotics/Robotics-Library/wiki/Customizing-Pre-Autonomous-Procedure)
 
 # User Control
+[Using Autonomous Modes in User Control](https://github.com/jeffreyshen19/parallax-library/wiki/Using-autonomous-modes-in-user-control)  
 [Advanced Remote Functionality](https://github.com/PARobotics/Robotics-Library/wiki/Registering-Different-Types-of-Button-Clicks)  
 [Configuring Bailout Button](https://github.com/PARobotics/Robotics-Library/wiki/Configuring-Bailout-Button)  
 [Custom User Control Procedure](https://github.com/PARobotics/Robotics-Library/wiki/Customizing-User-Control-Procedure)
