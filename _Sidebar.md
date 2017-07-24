@@ -20,6 +20,9 @@ Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)
 # Motor Control
 ![#f1c40f](https://placehold.it/15/f1c40f/000000?text=+) [Slew Rate Control](https://github.com/PARobotics/Robotics-Library/wiki/Slew-Rate-Control)  
 
+# Movement
+![#c0392b](https://placehold.it/15/c0392b/000000?text=+) [Field Positioning System](https://github.com/jeffreyshen19/parallax-library/wiki/Field-Positioning-System)  
+
 # Sensors
 ![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Accessing Battery Voltage](https://github.com/PARobotics/Robotics-Library/wiki/Accessing-Battery-Values)  
 ![#f1c40f](https://placehold.it/15/f1c40f/000000?text=+) [Sensor Struct](https://github.com/PARobotics/Robotics-Library/wiki/Using-the-Sensor-Struct)
