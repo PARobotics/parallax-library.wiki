@@ -1,4 +1,3 @@
-# Autonomous
 This library gives the ability for the user to toggle between 4 different autonomous modes: autoA, B, C, and programming skills. 
 
 ## Usage
