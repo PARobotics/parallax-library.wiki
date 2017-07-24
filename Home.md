@@ -8,7 +8,7 @@ In your RobotC file: `#include path/to/main.c`
 Done! 
 
 ## Usage and Configuration
-Check out the documentation and example code (add link in the future) to find out how to use / configure the library.
+Check out the documentation and [example code](https://github.com/jeffreyshen19/parallax-library/tree/master/Examples) to find out how to use / configure the library.
 
 ## Credits
 This project was developed by 8900 Parallax, the competitive robotics team at Phillips Academy. Programmers involved:
