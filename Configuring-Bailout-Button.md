@@ -1,4 +1,3 @@
-# Bailout
 It is helpful to have a button, for safety purposes, that stops all motors if the motor is malfunctioning. The library provides functionality to do that. 
 
 # Setup
