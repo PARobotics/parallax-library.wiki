@@ -1,5 +1,5 @@
 # Overview 
-[Home](https://github.com/jeffreyshen19/parallax-library/wiki)
+[Home](https://github.com/jeffreyshen19/parallax-library/wiki)  
 [Getting Started](https://github.com/PARobotics/Robotics-Library/wiki/Getting-Started)
 
 # Auton/Pre-Auton
