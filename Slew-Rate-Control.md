@@ -1,4 +1,3 @@
-# Slew Rate Control
 Adding a slew rate control to each motor means that instead of switching between two voltages really quickly, it gradually ramps up until it reaches the desired voltage. This is much better for the overall motor health and prevents motor burnout in rounds. 
 
 # Setup
