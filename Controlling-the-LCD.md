@@ -1,4 +1,3 @@
-# LCD 
 The LCD enables a robot to display sensor data, battery levels, funny messages, etc. as well as have various different autonomous modes to cycle between.  
 
 The LCD functionality provided by this library enables the user to display a message during user control and cycle between autonomous modes during pre autonomous.
