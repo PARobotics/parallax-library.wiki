@@ -1,2 +1,1 @@
-# Pre Autonomous Procedure
 The library automatically takes care of initializing tasks and resetting sensor values in pre autonomous, but if you want to run custom code in pre autonomous write the method `void preAutonProcedure()` in config.c
