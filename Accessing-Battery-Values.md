@@ -1,4 +1,3 @@
-# Battery
 This library provides the ability to access the voltages of the main battery and that of the power expander battery (Useful information to adjust motor voltages and display on the LCD). 
 
 # Setup
