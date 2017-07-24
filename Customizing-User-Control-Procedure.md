@@ -1,2 +1,1 @@
-# User Control Procedure
 The library automatically updates values during userControl's while loop, but if you want to execute any additional custom functions during user control, define the function `void userControlProcedure()` in config.c
