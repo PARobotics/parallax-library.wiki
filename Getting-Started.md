@@ -1,5 +1,3 @@
-# Getting Started
-
 This tutorial will guide you through integrating the robotics library into your own project. It assumes you have already installed the library into your project folder. 
 
 * First, include the library by adding this to the top of the main file: `#include path/to/library/main.c`. 
