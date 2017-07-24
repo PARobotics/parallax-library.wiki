@@ -1,4 +1,3 @@
-# Advanced Remote Functionality
 RobotC's support for the remote only gives a signal based on whether buttons are pressed or not. There is no native support if a user wants to execute only one function every time a button is pressed (push-release functionality) and the user cannot detect if a button is long held. 
 
 # Setup
