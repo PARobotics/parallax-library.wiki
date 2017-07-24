@@ -1,5 +1,3 @@
-# Sensor Struct
-
 This library provides the `sensor` structure for VEX sensors which makes monitoring their speed and values much more simple. 
 
 ## Setup
