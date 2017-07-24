@@ -1,5 +1,3 @@
-# Debugging
-
 This library provides functionality to make debugging your code easier. Simply enable specific debugging modes when you want to receive detailed output, and disable it otherwise. 
 
 ## Usage
