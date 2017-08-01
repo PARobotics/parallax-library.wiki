@@ -21,6 +21,7 @@ Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)
 ![#f1c40f](https://placehold.it/15/f1c40f/000000?text=+) [Slew Rate Control](https://github.com/PARobotics/Robotics-Library/wiki/Slew-Rate-Control)  
 
 # Movement
+![#c0392b](https://placehold.it/15/c0392b/000000?text=+) [PID Control](https://github.com/jeffreyshen19/parallax-library/wiki/PID-Control)  
 ![#c0392b](https://placehold.it/15/c0392b/000000?text=+) [Field Positioning System](https://github.com/jeffreyshen19/parallax-library/wiki/Field-Positioning-System)  
 
 # Sensors
