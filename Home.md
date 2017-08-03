@@ -3,6 +3,9 @@ This project houses the Robotics Library, which is an extensible framework for d
 
 Ready to start coding? [Get Started](https://github.com/jeffreyshen19/parallax-library/wiki/Getting-Started).
 
+## License
+This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](../LICENSE) file for details
+
 ## Credits
 This project was developed by 8900 Parallax, the competitive robotics team at Phillips Academy. Programmers involved:
 * Jeffrey Shen '19
