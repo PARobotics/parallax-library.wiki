@@ -13,7 +13,7 @@ Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)
 
 # User Control
 ![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Using Autonomous Modes in User Control](https://github.com/jeffreyshen19/parallax-library/wiki/Using-autonomous-modes-in-user-control)  
-![#f1c40f](https://placehold.it/15/f1c40f/000000?text=+) [More Remote Functionality](https://github.com/PARobotics/Robotics-Library/wiki/Registering-Different-Types-of-Button-Clicks)  
+![#f1c40f](https://placehold.it/15/f1c40f/000000?text=+) [More Remote Functionality](https://github.com/jeffreyshen19/parallax-library/wiki/Advanced-Remote-Functionality)  
 ![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Configuring Bailout Button](https://github.com/PARobotics/Robotics-Library/wiki/Configuring-Bailout-Button)  
 ![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Custom User Control Procedure](https://github.com/PARobotics/Robotics-Library/wiki/Customizing-User-Control-Procedure)
 
