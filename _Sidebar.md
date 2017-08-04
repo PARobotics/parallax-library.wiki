@@ -5,6 +5,7 @@ Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)
 # Overview 
 [Home](https://github.com/jeffreyshen19/parallax-library/wiki)  
 [Getting Started](https://github.com/PARobotics/Robotics-Library/wiki/Getting-Started)
+[Updating](https://github.com/jeffreyshen19/parallax-library/wiki/Updating-the-Library)
 
 # Auton/Pre-Auton
 ![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Controlling the LCD](https://github.com/PARobotics/Robotics-Library/wiki/Controlling-the-LCD)  
