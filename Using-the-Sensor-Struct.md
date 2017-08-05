@@ -6,14 +6,14 @@ Define and initialize a `sensor` within your code like the example below:
 
 ```
 sensor sensor_name;
-initializeSensor(&sensor_name, scaling_factor, sensor_port [, PID]); //PID is optional.
+initializeSensor(&sensor_name, scaling_factor, sensor_port [, &PID]); //PID is optional.
 ```
 
 The ampersand is necessary.
 
 * `sensor_port` is what port that this sensor is bound to (i.e. in1, dgtl1, I2C_1). 
 * `scaling_factor` is a float that will be multiplied by the raw sensor value, so if you want to convert the raw value into something more meaningful (i.e. degrees), do that here. 
-* `PID` is an optional parameter of type `pid` that defines the constants for a PID control. Include this if you plan on using this sensor within a PID control. If it is not included, all constants will be initialized as 0. Read more about a PID control [here](https://github.com/jeffreyshen19/parallax-library/wiki/PID-Control).
+* `PID` is an optional parameter which is a pointer to a struct of type `pid` that defines the constants for a PID control. Include this if you plan on using this sensor within a PID control. If it is not included, all constants will be initialized as 0. Read more about a PID control [here](https://github.com/jeffreyshen19/parallax-library/wiki/PID-Control).
 
 ## Usage
 
