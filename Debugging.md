@@ -10,6 +10,6 @@ If you want more fine control over what you want to be outputting, you can also 
 * `DEBUG_REMOTE`: If enabled, this will print whenever a PR button is pressed and released, and when it is long held. It will also print whenever the bailout button is pressed.
 * `DEBUG_SENSORS`: If enabled, this will print a sensor's value and speed whenever it is updated.
 * `DEBUG_SLEW`: If enabled, this will print the value and the requested value of each motor. 
-* `DEBUG_WHEEL`
+* `DEBUG_MOVE`: If enabled, this will print out the base's sensor values when calling each move function.
 
 However, if `DEBUG` is enabled, all debugs will go off regardless of whether the individual options are disabled. 
