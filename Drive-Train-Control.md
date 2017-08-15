@@ -35,7 +35,19 @@ void move(int V, int H, int X){
 ## Usage
 
 ### Movement Functions
+This library has been built to provide as much flexibility as possible when moving. 
 
+The movement functions: 
+* `void moveStop()`: Halts the drive train. 
+* `void moveFwd()`: Moves forward at full speed.
+* `void moveBkwd()`: Moves backward at full speed.
+* `void rotate(int vol)`: Rotates at voltage `vol` (positive is clockwise).
+* `void strafe(int vol)`: Strafes at voltage `vol`.
+* `void moveCurve(int level)`: Moves the robot in a curved motion based on the `level`. Level can be a number from -10 to 10, inclusive. A positive level curves the robot right, and a negative level curves the robot left. The larger the level's magnitude, the more it curves. 
+* `void moveCurveBkwd(int level)`: Moves the robot in a backwards curved motion. Level can be a number from -10 to 10, inclusive. A positive level curves the robot left, and a negative level curves the robot right. The larger the level's magnitude, the more it curves. 
+* Of course, you can also use `void move(int V, int H, int X)` or any other thing that moves the wheels. 
+
+The tracking functions:  
 
 ### Field Positioning System
 
@@ -77,5 +89,3 @@ rotateBy(900, 5000); //90 degrees, 5 seconds to do so
 moveStop();
 MOVE_MONITOR = STOP;
 ```
-
-### Field Positioning System
