@@ -34,8 +34,15 @@ void move(int V, int H, int X){
 
 ## Usage
 
-### Movement Functions
-This library has been built to provide as much flexibility as possible when moving. 
+### Movement Control
+This library has been built to provide as much flexibility as possible when moving. So, to do a move (say, rotate 90 degrees), you need to:
+
+1) Refresh the wheels
+2) Start a movement function
+3) Start a tracking function
+4) End the movement
+
+This will all make sense in a second! Just read the examples below, and the explanation of why the code was structured this way.  
 
 **The movement functions**: 
 * `void moveStop()`: Halts the drive train. 
@@ -52,6 +59,32 @@ This library has been built to provide as much flexibility as possible when movi
 * `void strafeBy(int dist, int tlimit)`: `dist` is in 0.1 inches and `tlimit` is in milliseconds. Holds the robot in a loop until the robot has moved a lateral distance of `dist`, or `tlimit` milliseconds have passed.
 * `void rotateBy(int ang, int tlimit)`: `ang` is in 0.1 degrees and `tlimit` is in milliseconds. Holds the robot in a loop until the robot has rotated `ang` degrees, or `tlimit` milliseconds have passed.
 
+**Examples**:
+```
+//A simple move (move 20 inches forward)
+MOVE_MONITOR = START;
+refreshDrive(); //Refresh
+moveFwd(); //Movement Function
+moveBy(200, 5000); //Tracker Function
+moveStop(); //End the movement 
+MOVE_MONITOR = STOP;
+```
+Moves can be chained together:
+```
+//Move forward by 10 inches, then rotate 90 degrees clockwise:
+MOVE_MONITOR = START;
+refreshDrive(); //Refresh
+moveFwd(); //Movement Function
+moveBy(100, 5000); //Tracker Function
+//Movement doesn't always need to be ended by a stop
+
+refreshDrive(); //Refresh before each move
+rotate(127);  //Movement Function
+rotateBy(900, 5000); //Tracker Function
+moveStop(); //End the movement
+MOVE_MONITOR = STOP;
+```
+
 ### Field Positioning System
 
 To use the field positioning system, you first need to set the robot's initial position (this is the coordinate it starts at). Call this (in autonomous, or pre autonomous, usually): 
@@ -65,30 +98,4 @@ To get the robot's position:
 driveGetX(); //Get the X position in 0.1 inches
 driveGetY(); //Get the Y position in 0.1 inches
 driveGetDegrees(); //Get the rotation in 0.1 degrees
-```
-
-## Examples
-
-### Movement Functions
-To move forward by 20 inches:
-```
-MOVE_MONITOR = START;
-refreshDrive();
-moveFwd();
-moveBy(200, 5000); //20 inches, 5 seconds to do so
-moveStop();
-MOVE_MONITOR = STOP;
-```
-Move forward by 10 inches, then rotate 90 degrees clockwise:
-```
-MOVE_MONITOR = START;
-refreshDrive();
-moveFwd();
-moveBy(100, 5000); //10 inches, 5 seconds to do so
-
-refreshDrive();
-rotate(127); 
-rotateBy(900, 5000); //90 degrees, 5 seconds to do so
-moveStop();
-MOVE_MONITOR = STOP;
 ```
