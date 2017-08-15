@@ -23,6 +23,7 @@ Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)
 
 # Movement
 ![#c0392b](https://placehold.it/15/c0392b/000000?text=+) [PID Control](https://github.com/jeffreyshen19/parallax-library/wiki/PID-Control)  
+![#c0392b](https://placehold.it/15/c0392b/000000?text=+) [Drive Train Control](https://github.com/jeffreyshen19/parallax-library/wiki/Drive-Train-Control)
 
 # Sensors
 ![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Accessing Battery Voltage](https://github.com/PARobotics/Robotics-Library/wiki/Accessing-Battery-Values)  
