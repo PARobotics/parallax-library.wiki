@@ -85,6 +85,23 @@ moveStop(); //End the movement
 MOVE_MONITOR = STOP;
 ```
 
+**Why this way?**  
+The system was designed in this way to be asynchronous and flexible. You can do any type of movement you desire (even non-linear movement like `moveCurve()`), and still have it be tracked using our tracker functions. Moreover, the system is asynchronous because it allows you to perform actions while moving at the same time. For example:
+
+```
+MOVE_MONITOR = START;
+refreshDrive(); 
+moveFwd();
+
+//LIFT YOUR ROBOT'S LIFT UP
+ 
+moveBy(200, 5000); 
+moveStop();
+MOVE_MONITOR = STOP;
+```
+
+In this example, the robot will still move 20 inches, but it will also starting lifting the robot's lift up. In autonomous, this saves tons of time. 
+
 ### Field Positioning System
 
 To use the field positioning system, you first need to set the robot's initial position (this is the coordinate it starts at). Call this (in autonomous, or pre autonomous, usually): 
