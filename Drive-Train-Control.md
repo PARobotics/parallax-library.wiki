@@ -39,6 +39,18 @@ void move(int V, int H, int X){
 
 ### Field Positioning System
 
+To use the field positioning system, you first need to set the robot's initial position (this is the coordinate it starts at). Call this (in autonomous, or pre autonomous, usually): 
+```
+resetDrive(x, y, r);
+```
+X and Y are integers in units of 0.1 inches, and R is an integer in units of 0.1 degrees. This method can also be called later to manually reset the robot's position. *Be careful: This position needs to be correct otherwise the rest of the field positioning system will be wrong.* If not called, the default values will all be 0.
+ 
+To get the robot's position:
+```
+driveGetX(); //Get the X position in 0.1 inches
+driveGetY(); //Get the Y position in 0.1 inches
+driveGetDegrees(); //Get the rotation in 0.1 degrees
+```
 
 ## Examples
 
