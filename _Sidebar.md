@@ -27,7 +27,7 @@ Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)
 
 # Sensors
 ![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Accessing Battery Voltage](https://github.com/PARobotics/Robotics-Library/wiki/Accessing-Battery-Values)  
-![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Controlling LEDs](https://github.com/jeffreyshen19/parallax-library/wiki/LEDs)
+![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Controlling LEDs](https://github.com/jeffreyshen19/parallax-library/wiki/LEDs)  
 ![#f1c40f](https://placehold.it/15/f1c40f/000000?text=+) [Sensor Struct](https://github.com/PARobotics/Robotics-Library/wiki/Using-the-Sensor-Struct)
 
 # Debugging
