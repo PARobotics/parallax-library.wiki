@@ -33,3 +33,5 @@ Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)
 # Debugging
 ![#f1c40f](https://placehold.it/15/f1c40f/000000?text=+) [Enabling Debugging](https://github.com/PARobotics/parallax-library/wiki/Debugging)
 
+# Miscellaneous
+![#2ecc71](https://placehold.it/15/2ecc71/000000?text=+) [Utility Functions](https://github.com/jeffreyshen19/parallax-library/wiki/Utility-Functions)
