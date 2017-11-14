@@ -46,6 +46,7 @@ This will all make sense in a second! Just read the examples below, and the expl
 
 **The movement functions**: 
 * `void moveStop()`: Halts the drive train. 
+* `void moveVertical(int vol)`: Moves vertically at the specified voltage.
 * `void moveFwd()`: Moves forward at full speed.
 * `void moveBkwd()`: Moves backward at full speed.
 * `void rotate(int vol)`: Rotates at voltage `vol` (positive is clockwise).
@@ -101,6 +102,27 @@ MOVE_MONITOR = STOP;
 ```
 
 In this example, the robot will still move 20 inches, but it will also starting lifting the robot's lift up. In autonomous, this saves tons of time. 
+
+### Advanced Movements
+
+The functions illustrated above do not provide any braking logic. Thus, they are fine for less precise movements, but will not be accurate for moving small distances, or moving precise amounts. The following functions are used in the same way as above, except they use a PID control for accurate movement: 
+
+* `void moveByPID(int dist, int tlimit)`
+* `void strafe(int dist, int tlimit)`
+* `void rotate(int ang, int tlimit)`
+
+**In order for these functions to work, each base sensor must be initialized with a PID struct.** Then, use them in the same way: 
+
+```
+//A simple ACCURATE move (move 20 inches forward)
+MOVE_MONITOR = START;
+refreshDrive(); //Refresh
+moveFwd(); //Movement Function
+moveByPID(200, 5000); //Tracker Function
+MOVE_MONITOR = STOP;
+```
+
+Notice how there is no longer `moveStop()`. This is because PID functions automatically stop after they are completed. 
 
 ### Field Positioning System
 
