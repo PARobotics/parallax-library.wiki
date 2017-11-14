@@ -107,18 +107,18 @@ In this example, the robot will still move 20 inches, but it will also starting 
 
 The functions illustrated above do not provide any braking logic. Thus, they are fine for less precise movements, but will not be accurate for moving small distances, or moving precise amounts. The following functions are used in the same way as above, except they use a PID control for accurate movement: 
 
-* `void moveByPID(int dist, int tlimit)`
-* `void strafe(int dist, int tlimit)`
-* `void rotate(int ang, int tlimit)`
+* `void moveByPID(int dist, int dir, int tlimit)`
+* `void strafe(int dist, int dir, int tlimit)`
+* `void rotate(int ang, int dir, int tlimit)`
 
-**In order for these functions to work, each base sensor must be initialized with a PID struct.** Then, use them in the same way: 
+**In order for these functions to work, each base sensor must be initialized with a PID struct.** Notice how each function has an extra parameter `dir`. This just specifies the direction the robot is moving in. So, if the robot is moving forward, `moveByPID` should be called with a dir of `1`. If it is moving backwards, `dir` should be -1. Then, use them in the same way: 
 
 ```
 //A simple ACCURATE move (move 20 inches forward)
 MOVE_MONITOR = START;
 refreshDrive(); //Refresh
 moveFwd(); //Movement Function
-moveByPID(200, 5000); //Tracker Function
+moveByPID(200, 1, 5000); //Tracker Function 
 MOVE_MONITOR = STOP;
 ```
 
