@@ -4,7 +4,7 @@ Advanced Features: ![#c0392b](https://placehold.it/15/c0392b/000000?text=+)
 
 # Overview 
 [Home](https://github.com/jeffreyshen19/parallax-library/wiki)  
-[Getting Started](https://github.com/PARobotics/Robotics-Library/wiki/Getting-Started)
+[Getting Started](https://github.com/PARobotics/Robotics-Library/wiki/Getting-Started)  
 [Updating](https://github.com/jeffreyshen19/parallax-library/wiki/Updating-the-Library)
 
 # Auton/Pre-Auton
